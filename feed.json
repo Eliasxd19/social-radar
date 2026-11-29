@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-11-29T15:11:22Z",
+  "generated_at": "2026-11-29T22:30:03Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
   "google_trends": [
     {
-      "id": "a7d077cdfb4e4755",
-      "query": "minecraft originally crossword",
-      "value": "+1950%"
-    },
-    {
       "id": "2efde9eff8f37e73",
       "query": "sword art offline minecraft",
-      "value": "+1200%"
+      "value": "+1150%"
     },
     {
       "id": "9759d58db565b29b",
@@ -27,32 +22,37 @@
     {
       "id": "80663abf4dff3eae",
       "query": "mike tomlin minecraft city",
-      "value": "+180%"
+      "value": "+190%"
     },
     {
       "id": "3361c53b322f2a5a",
       "query": "mineillion",
-      "value": "+110%"
+      "value": "+120%"
     },
     {
       "id": "b9c3ffedd554cc82",
       "query": "minecraft krillion",
-      "value": "+90%"
+      "value": "+100%"
+    },
+    {
+      "id": "0d25cd7788127f8c",
+      "query": "minecraft nintendo switch",
+      "value": "+60%"
     },
     {
       "id": "18a64facf2570166",
       "query": "minecraft lego sets",
-      "value": "+50%"
+      "value": "+60%"
+    },
+    {
+      "id": "0f024f603fbd6f36",
+      "query": "minecraft switch",
+      "value": "+40%"
     },
     {
       "id": "80562c2f31085c17",
       "query": "minecraft switch 2",
-      "value": "+50%"
-    },
-    {
-      "id": "41c87cb67c5abaf5",
-      "query": "lego minecraft",
-      "value": "+50%"
+      "value": "+40%"
     }
   ]
 }
