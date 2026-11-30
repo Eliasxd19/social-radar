@@ -1,38 +1,33 @@
 {
-  "generated_at": "2026-11-30T06:33:26Z",
+  "generated_at": "2026-11-30T20:52:26Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
   "google_trends": [
     {
-      "id": "2efde9eff8f37e73",
-      "query": "sword art offline minecraft",
-      "value": "+700%"
-    },
-    {
       "id": "9759d58db565b29b",
       "query": "minellion",
-      "value": "+500%"
-    },
-    {
-      "id": "a7a60cb3d39b2fc8",
-      "query": "peony minecraft",
-      "value": "+350%"
+      "value": "+550%"
     },
     {
       "id": "0ac3c8c067668403",
       "query": "mike tomlin minecraft",
-      "value": "+300%"
+      "value": "+350%"
     },
     {
       "id": "3361c53b322f2a5a",
       "query": "mineillion",
-      "value": "+160%"
+      "value": "+200%"
+    },
+    {
+      "id": "2efde9eff8f37e73",
+      "query": "sword art offline minecraft",
+      "value": "+190%"
     },
     {
       "id": "b9c3ffedd554cc82",
       "query": "minecraft krillion",
-      "value": "+100%"
+      "value": "+140%"
     },
     {
       "id": "18a64facf2570166",
@@ -40,18 +35,23 @@
       "value": "+60%"
     },
     {
-      "id": "0f024f603fbd6f36",
-      "query": "minecraft switch",
-      "value": "+60%"
+      "id": "b1c51f14fd450305",
+      "query": "minecraft magnetic blocks",
+      "value": "+50%"
+    },
+    {
+      "id": "80562c2f31085c17",
+      "query": "minecraft switch 2",
+      "value": "+50%"
     },
     {
       "id": "0d25cd7788127f8c",
       "query": "minecraft nintendo switch",
-      "value": "+40%"
+      "value": "+50%"
     },
     {
-      "id": "d82e4ce1b02e793d",
-      "query": "minecraft lego",
+      "id": "0f024f603fbd6f36",
+      "query": "minecraft switch",
       "value": "+40%"
     }
   ]
