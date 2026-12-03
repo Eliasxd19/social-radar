@@ -1,53 +1,7 @@
 {
-  "generated_at": "2026-12-02T10:14:54Z",
+  "generated_at": "2026-12-03T14:35:05Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
-  "google_trends": [
-    {
-      "id": "9759d58db565b29b",
-      "query": "minellion",
-      "value": "+500%"
-    },
-    {
-      "id": "3361c53b322f2a5a",
-      "query": "mineillion",
-      "value": "+450%"
-    },
-    {
-      "id": "0ac3c8c067668403",
-      "query": "mike tomlin minecraft",
-      "value": "+350%"
-    },
-    {
-      "id": "b9c3ffedd554cc82",
-      "query": "minecraft krillion",
-      "value": "+160%"
-    },
-    {
-      "id": "b1c51f14fd450305",
-      "query": "minecraft magnetic blocks",
-      "value": "+60%"
-    },
-    {
-      "id": "18a64facf2570166",
-      "query": "minecraft lego sets",
-      "value": "+50%"
-    },
-    {
-      "id": "ce61b293b6d7bced",
-      "query": "minecraft krillion game",
-      "value": "+50%"
-    },
-    {
-      "id": "80562c2f31085c17",
-      "query": "minecraft switch 2",
-      "value": "+40%"
-    },
-    {
-      "id": "89216e2416982ccf",
-      "query": "minecraft toys",
-      "value": "+40%"
-    }
-  ]
+  "google_trends": []
 }
