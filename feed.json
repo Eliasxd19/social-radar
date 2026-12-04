@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-04T08:52:37Z",
+  "generated_at": "2026-12-04T18:46:08Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
-  "google_trends": []
+  "google_trends": [
+    {
+      "id": "5d025dbd4a26168c",
+      "query": "how to craft minecraft stairs?",
+      "value": "+4400%"
+    },
+    {
+      "id": "3361c53b322f2a5a",
+      "query": "mineillion",
+      "value": "+500%"
+    },
+    {
+      "id": "b53c75bf81777499",
+      "query": "minillion",
+      "value": "+450%"
+    },
+    {
+      "id": "9759d58db565b29b",
+      "query": "minellion",
+      "value": "+350%"
+    },
+    {
+      "id": "b9c3ffedd554cc82",
+      "query": "minecraft krillion",
+      "value": "+170%"
+    },
+    {
+      "id": "ce61b293b6d7bced",
+      "query": "minecraft krillion game",
+      "value": "+90%"
+    },
+    {
+      "id": "1d6624577410835a",
+      "query": "minecraft wordle",
+      "value": "+80%"
+    },
+    {
+      "id": "8a067693e97ac4b9",
+      "query": "minecraft education download",
+      "value": "+60%"
+    },
+    {
+      "id": "4b24b5be3a4fb491",
+      "query": "minecraft education",
+      "value": "+60%"
+    },
+    {
+      "id": "f3af783c0cf59976",
+      "query": "minecraftle",
+      "value": "+50%"
+    }
+  ]
 }
