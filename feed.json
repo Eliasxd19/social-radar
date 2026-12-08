@@ -1,7 +1,58 @@
 {
-  "generated_at": "2026-12-07T14:44:45Z",
+  "generated_at": "2026-12-08T04:50:01Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
-  "google_trends": []
+  "google_trends": [
+    {
+      "id": "5d025dbd4a26168c",
+      "query": "how to craft minecraft stairs?",
+      "value": "+5200%"
+    },
+    {
+      "id": "596f259f44a5c27b",
+      "query": "minecraft axolotl pet surge",
+      "value": "+1300%"
+    },
+    {
+      "id": "b53c75bf81777499",
+      "query": "minillion",
+      "value": "+120%"
+    },
+    {
+      "id": "3361c53b322f2a5a",
+      "query": "mineillion",
+      "value": "+110%"
+    },
+    {
+      "id": "e525ff1839d9e43e",
+      "query": "mineillion minecraft",
+      "value": "+110%"
+    },
+    {
+      "id": "4b24b5be3a4fb491",
+      "query": "minecraft education",
+      "value": "+100%"
+    },
+    {
+      "id": "ebc56023a1f107a0",
+      "query": "do a barrel roll",
+      "value": "+90%"
+    },
+    {
+      "id": "8a067693e97ac4b9",
+      "query": "minecraft education download",
+      "value": "+90%"
+    },
+    {
+      "id": "9163820666604bfa",
+      "query": "67",
+      "value": "+80%"
+    },
+    {
+      "id": "1d6624577410835a",
+      "query": "minecraft wordle",
+      "value": "+50%"
+    }
+  ]
 }
