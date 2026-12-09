@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:18:37Z",
+  "generated_at": "2026-12-09T17:40:21Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
@@ -7,32 +7,27 @@
     {
       "id": "5d025dbd4a26168c",
       "query": "how to craft minecraft stairs?",
-      "value": "+5000%"
+      "value": "+3850%"
     },
     {
-      "id": "7d7a9f0103164970",
-      "query": "minecraft deep freeze",
-      "value": "+300%"
+      "id": "4d64548261c35a8a",
+      "query": "deep freeze minecraft",
+      "value": "+350%"
     },
     {
       "id": "772d9b7924c9459b",
       "query": "minecraft 26.4",
-      "value": "+250%"
+      "value": "+300%"
     },
     {
       "id": "9befe2e4744d3368",
       "query": "new minecraft update",
-      "value": "+130%"
+      "value": "+140%"
     },
     {
       "id": "b059bce9b56a5156",
       "query": "minecraft update",
-      "value": "+80%"
-    },
-    {
-      "id": "8a067693e97ac4b9",
-      "query": "minecraft education download",
-      "value": "+70%"
+      "value": "+90%"
     },
     {
       "id": "4b24b5be3a4fb491",
@@ -40,19 +35,24 @@
       "value": "+70%"
     },
     {
-      "id": "3361c53b322f2a5a",
-      "query": "mineillion",
-      "value": "+70%"
-    },
-    {
-      "id": "9163820666604bfa",
-      "query": "67",
+      "id": "8a067693e97ac4b9",
+      "query": "minecraft education download",
       "value": "+60%"
     },
     {
       "id": "ebc56023a1f107a0",
       "query": "do a barrel roll",
-      "value": "+60%"
+      "value": "+50%"
+    },
+    {
+      "id": "9163820666604bfa",
+      "query": "67",
+      "value": "+50%"
+    },
+    {
+      "id": "85dde1027107da74",
+      "query": "eaglercraft",
+      "value": "+40%"
     }
   ]
 }
