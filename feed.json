@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-11T01:09:59Z",
+  "generated_at": "2026-12-11T17:43:06Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
-  "google_trends": [
-    {
-      "id": "772d9b7924c9459b",
-      "query": "minecraft 26.4",
-      "value": "+450%"
-    },
-    {
-      "id": "7d7a9f0103164970",
-      "query": "minecraft deep freeze",
-      "value": "+400%"
-    },
-    {
-      "id": "9befe2e4744d3368",
-      "query": "new minecraft update",
-      "value": "+200%"
-    },
-    {
-      "id": "b059bce9b56a5156",
-      "query": "minecraft update",
-      "value": "+100%"
-    }
-  ]
+  "google_trends": []
 }
