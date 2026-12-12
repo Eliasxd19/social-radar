@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-11T17:43:06Z",
+  "generated_at": "2026-12-12T09:12:18Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
-  "google_trends": []
+  "google_trends": [
+    {
+      "id": "772d9b7924c9459b",
+      "query": "minecraft 26.4",
+      "value": "+650%"
+    },
+    {
+      "id": "7d7a9f0103164970",
+      "query": "minecraft deep freeze",
+      "value": "+400%"
+    },
+    {
+      "id": "ff2eab54e501e6a4",
+      "query": "minecraft new update",
+      "value": "+200%"
+    },
+    {
+      "id": "c11aa6059280f66b",
+      "query": "needs of nature minecraft",
+      "value": "+190%"
+    },
+    {
+      "id": "27b415a26754a860",
+      "query": "needs of nature minecraft mod",
+      "value": "+190%"
+    },
+    {
+      "id": "b059bce9b56a5156",
+      "query": "minecraft update",
+      "value": "+100%"
+    },
+    {
+      "id": "745cb482277562f9",
+      "query": "twi shorts",
+      "value": "+60%"
+    }
+  ]
 }
