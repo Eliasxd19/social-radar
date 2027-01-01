@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:13:23Z",
+  "generated_at": "2027-01-01T09:22:37Z",
   "tiktok": [],
   "instagram": [],
   "reddit": [],
@@ -7,17 +7,12 @@
     {
       "id": "a0802f70be8b652f",
       "query": "minecraft snowball showdown",
-      "value": "+750%"
+      "value": "+700%"
     },
     {
       "id": "9f9d525307d56142",
       "query": "minecraft redeem",
-      "value": "+190%"
-    },
-    {
-      "id": "196e79be58cf95a0",
-      "query": "minecraft capes",
-      "value": "+80%"
+      "value": "+150%"
     },
     {
       "id": "5ac41513dbca9631",
@@ -25,24 +20,19 @@
       "value": "+80%"
     },
     {
+      "id": "196e79be58cf95a0",
+      "query": "minecraft capes",
+      "value": "+80%"
+    },
+    {
       "id": "9f7aa95fcb0ee13e",
       "query": "minecraft experience american dream",
-      "value": "+70%"
+      "value": "+60%"
     },
     {
       "id": "2047c587334617f7",
       "query": "microsoft account",
       "value": "+50%"
-    },
-    {
-      "id": "62b7678241ae74c2",
-      "query": "minecraft account",
-      "value": "+40%"
-    },
-    {
-      "id": "56111cbbb4e1da98",
-      "query": "funny shorts",
-      "value": "+60%"
     }
   ]
 }
